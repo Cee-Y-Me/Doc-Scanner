@@ -1,0 +1,20 @@
+{
+  "node": {
+    "401fb7600c28371a43526ebe1584e3614cc8014806": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions/extract-math-from-image.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "extractMathFromImage",
+          "filename": "app/actions/extract-math-from-image.ts"
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      },
+      "exportedName": "extractMathFromImage",
+      "filename": "app/actions/extract-math-from-image.ts"
+    }
+  },
+  "edge": {}
+}
